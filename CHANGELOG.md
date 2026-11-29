@@ -4,6 +4,11 @@
 
 ## [Unreleased]
 
+## [0.4.3] - 2026-11-29
+
+- Removed macOS Spotlight indexing and the Quick Look `.animac` preview extension to keep the bundle minimal and avoid macOS Spotlight third-party grouping friction.
+- Updated public documentation, `SECURITY.md`, and storefront `README.md` (dynamic release badge, updated feature catalog, keyboard shortcuts, and clearer macOS Gatekeeper onboarding).
+
 ## [0.4.2] - 2026-11-26
 
 - Added native macOS **Spotlight** library indexing (`SpotlightIndexService`, `CoreSpotlight`) with interactive `.animac` Quick Look preview cards (`AniMacQuickLook.appex`) supporting cover thumbnails, progress bars, `+1` episode/chapter quick increment via `animac://increment/<id>`, and Space/Escape keyboard dismissal. Strictly excludes `18+`, private entries, and Demo Mode.
