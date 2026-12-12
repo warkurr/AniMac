@@ -4,6 +4,13 @@
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-12
+
+- Added **Window Ambiance & Dynamic Theme** engine (`WindowAmbianceStyle`: Classic, Translucent, Dynamic artwork-driven palettes & halos, Sakura, Midnight Tokyo, Manga Paper), smooth GPU veil/opacity and banner fade (`Classic`, `Soft`, `Halo`) controls with magnetic `0% / 50% / 100%` anchor points, and instant system/forced appearance synchronization (`resolvedColorScheme`).
+- Added poster hover elevation/shadow across grids and detail thumbnails, removed the explicit lightbox zoom overlay icon, removed flag emojis from streaming country selectors, and separated `DiscoveryStore` for faster cached discovery browsing.
+- Improved UI/UX and accessibility: adaptive light/dark `anilistBlue` contrast, stronger lower-banner scrim contrast for `BannerTrackingBar`, left-aligned search result grids, deduplicated secondary titles, partial `(month, day)` date formatting, synchronous RAM image cache fast-path, and VoiceOver / `Reduce Motion` / `Reduce Transparency` support.
+- Hardened security, concurrency, and reliability: fail-closed SHA-256 update verification with strict `warkurr/AniMac` asset host/redirect checks, Time Machine exclusion and `lstat` dangling-symlink rejection in `KeychainService`, HTTPS-only image cache redirects, OAuth TTL and generation guards across `AuthenticationManager`, `LibraryStore`, `DiscoveryStore`, `CacheManager`, and `GraphQLClient`, plus an expanded `6,369`-assertion unit test suite (`arm64` + `x86_64`).
+
 ## [0.4.3] - 2026-11-29
 
 - Removed macOS Spotlight indexing and the Quick Look `.animac` preview extension to keep the bundle minimal and avoid macOS Spotlight third-party grouping friction.
