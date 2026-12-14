@@ -35,36 +35,36 @@
 
 <table>
   <tr>
-    <th width="50%" align="center">Discovery (Home)</th>
+    <th width="50%" align="center">Discovery (Home · Dynamic Ambiance)</th>
     <th width="50%" align="center">Personal Library</th>
   </tr>
   <tr>
-    <td><img src="Assets/Screenshots/discovery.png" alt="Discovery (Home)" /></td>
+    <td><img src="Assets/Screenshots/discovery.png" alt="Discovery (Home · Dynamic Ambiance)" /></td>
     <td><img src="Assets/Screenshots/library.png" alt="Personal Library" /></td>
   </tr>
   <tr>
     <th align="center">Media Detail &amp; Inline Tracking</th>
-    <th align="center">Global Search &amp; Tag Filter (Dark Mode)</th>
+    <th align="center">Global Search &amp; Tag Filters</th>
   </tr>
   <tr>
     <td><img src="Assets/Screenshots/detail.png" alt="Media Detail &amp; Inline Tracking" /></td>
-    <td><img src="Assets/Screenshots/search.png" alt="Global Search &amp; Tag Filter" /></td>
+    <td><img src="Assets/Screenshots/search.png" alt="Global Search &amp; Tag Filters" /></td>
+  </tr>
+  <tr>
+    <th align="center">Sakura Ambiance (Light Mode)</th>
+    <th align="center">Appearance &amp; Window Ambiances</th>
+  </tr>
+  <tr>
+    <td><img src="Assets/Screenshots/theme_sakura.png" alt="Sakura Ambiance (Light Mode)" /></td>
+    <td><img src="Assets/Screenshots/settings.png" alt="Appearance &amp; Window Ambiances" /></td>
   </tr>
   <tr>
     <th align="center">Menu Bar Companion (Light &amp; Dark)</th>
-    <th align="center">Personal Statistics (Dark Mode)</th>
+    <th align="center">Personal Statistics</th>
   </tr>
   <tr>
-    <td><img src="Assets/Screenshots/menubar.png" alt="Menu Bar Companion" /></td>
+    <td><img src="Assets/Screenshots/menubar.png" alt="Menu Bar Companion (Light &amp; Dark)" /></td>
     <td><img src="Assets/Screenshots/statistics.png" alt="Personal Statistics" /></td>
-  </tr>
-  <tr>
-    <th align="center">Trending &amp; Airing Countdowns</th>
-    <th align="center">Native Settings &amp; Liquid Glass</th>
-  </tr>
-  <tr>
-    <td><img src="Assets/Screenshots/trending.png" alt="Trending &amp; Airing Countdowns" /></td>
-    <td><img src="Assets/Screenshots/settings.png" alt="Native Settings &amp; Liquid Glass" /></td>
   </tr>
 </table>
 
