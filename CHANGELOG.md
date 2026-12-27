@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-27
+
+- Fixed Menu Bar schedule and unread badge dropping recently finished anime as soon as their final episode aired (`nextAiringEpisode = nil`) even with unwatched episodes remaining. Shows now remain in the catch-up list until the final episode is marked watched (including right after `endDate` while AniList still reports `RELEASING`), while keeping older finished backlog anime excluded.
+
 ## [0.5.0] - 2026-12-12
 
 - Added **Window Ambiance & Dynamic Theme** engine (`WindowAmbianceStyle`: Classic, Translucent, Dynamic artwork-driven palettes & halos, Sakura, Midnight Tokyo, Manga Paper), smooth GPU veil/opacity and banner fade (`Classic`, `Soft`, `Halo`) controls with magnetic `0% / 50% / 100%` anchor points, and instant system/forced appearance synchronization (`resolvedColorScheme`).
