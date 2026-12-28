@@ -84,7 +84,7 @@
 
 ### Media Details, Discovery & Global Search
 - **Inline Hero Tracking & Poster Lightbox** — Edit status, progress, and score directly from the hero banner, inspect cover art in a full-window blurred lightbox, and browse cast, staff, and relations.
-- **Where to Watch** — Country-specific legal streaming availability on anime detail pages via JustWatch and AniList links, with automatic macOS region detection and manual country switcher.
+- **Where to Watch** — Official streaming links listed on AniList, shown on anime detail pages.
 - **Discovery & Global Search (`⌘F`)** — Explore trending, seasonal, upcoming, and top-rated charts, or run paginated search across anime, manga, characters, and staff with genre and 430+ localized AniList tag filters.
 
 ### Statistics, Demo Mode & Native Craft
@@ -126,7 +126,7 @@ brew upgrade --cask animac
 
 ### Automatic Updates
 
-AniMac includes a built-in updater (**Settings → About → Check for Updates**) that checks GitHub Releases, verifies the `.dmg` SHA-256 checksum and code signature, and installs updates in one click.
+AniMac includes a built-in updater (**Settings → About → Check for Updates**) that checks GitHub Releases, verifies the `.dmg` SHA-256 checksum, Ed25519 signature and code signature, and installs updates in one click.
 
 ---
 
@@ -167,7 +167,7 @@ AniMac is free to download and use without ads or telemetry. If it makes trackin
 
 ## Disclaimer
 
-AniMac is an independent, unofficial third-party client and is not affiliated with, endorsed by, or partnered with AniList, AniChart, or JustWatch. All trademarks, logos, and media data belong to their respective owners.
+AniMac is an independent, unofficial third-party client and is not affiliated with, endorsed by, or partnered with AniList or AniChart. All trademarks, logos, and media data belong to their respective owners.
 
 ## License
 

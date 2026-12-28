@@ -2,11 +2,31 @@
 
 > **Versioning note:** Starting with `0.3.0`, AniMac adopts pre-1.0 `0.x.y` Semantic Versioning (`CFBundleVersion` remains monotonically increasing from `3`). Prior tags `1.0.0` (build `1`) and `1.1.0` (build `2`) correspond to the initial `0.1.0` and `0.2.0` milestones.
 
-## [Unreleased]
+## [0.5.1] - 2026-12-28
 
-## [0.5.1] - 2026-12-27
+> Build `11` replaces the files first published on 2026-12-27 (build `10`).
 
+### Added
+- Start and finish dates can be edited, set to today, or cleared from the tracking sheet.
+- A banner now explains when the AniList session has expired, instead of silently emptying the library.
+- Updates are checked daily while the app keeps running, with a notice in the menu bar popover.
+- In-app updates must now carry a valid Ed25519 signature from the maintainer, and the downloaded app must be the announced version.
+
+### Changed
+- **Where to Watch** now only lists the official links provided by AniList. JustWatch, the streaming country setting, and the subscription/free labels were removed.
+- Starting a rewatch or reread resets progress to zero, and finishing one increments its counter.
+- Completing a manga fills in its volumes from every screen.
+- `⌘Q` now really quits AniMac. Quitting from the Dock still follows the menu bar setting.
+- Background sync also runs when the menu bar icon is disabled.
+- Release builds use the Hardened Runtime.
+
+### Fixed
 - Fixed Menu Bar schedule and unread badge dropping recently finished anime as soon as their final episode aired (`nextAiringEpisode = nil`) even with unwatched episodes remaining. Shows now remain in the catch-up list until the final episode is marked watched (including right after `endDate` while AniList still reports `RELEASING`), while keeping older finished backlog anime excluded.
+- Delivered airing notifications no longer disappear from Notification Center at each sync.
+- An unknown value added by AniList no longer makes a whole page or library fail to load.
+- A sync interrupted by a local change is retried instead of being dropped.
+- A dismissed update banner no longer comes back for the same version.
+- A warning is shown when the sign-in could not be saved to disk.
 
 ## [0.5.0] - 2026-12-12
 
